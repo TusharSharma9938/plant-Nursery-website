@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pots &amp; Planters — Green Haven Botanical Nursery</title>
+  <meta name="description" content="Shop architectural ceramic, breathable Jaipur terracotta, lightweight fiberstone planters, and cedar plant pedestals at Green Haven.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="pots" data-nav="pots">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero page-hero--split">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span aria-current="page">Pots &amp; Planters</span>
+          </nav>
+          <span class="eyebrow">Architectural Vessels</span>
+          <h1 class="page-title">Pots &amp; Planters</h1>
+          <p class="page-lead">Every vessel is engineered with root health in mind—pre-drilled drainage holes, matching saucers, and breathable mineral craftsmanship.</p>
+        </div>
+        <div class="page-hero-img">
+          <img src="assets/images/banner-planters.jpg" alt="Handcrafted minimalist ceramic and terracotta planters">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-controls">
+          <div class="controls-top">
+            <div class="filter-search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="catalog-search" class="filter-search-input" placeholder="Search ceramic, terracotta, fiberstone..." aria-label="Search planters">
+            </div>
+
+            <div class="controls-selects">
+              <select id="sort-select" class="select-control" aria-label="Sort planters">
+                <option value="featured">Sort: Featured</option>
+                <option value="best-selling">Best Selling</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-chips-row">
+            <div class="filter-chips" role="group" aria-label="Planter material filters">
+              <button type="button" class="filter-chip is-active" data-filter="all">All Planters</button>
+              <button type="button" class="filter-chip" data-filter="Ceramic">Ceramic</button>
+              <button type="button" class="filter-chip" data-filter="Terracotta">Terracotta</button>
+              <button type="button" class="filter-chip" data-filter="Fiberstone">Fiberstone</button>
+              <button type="button" class="filter-chip" data-filter="Wood & Ceramic">Pedestal Stands</button>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:0.85rem;">
+              <span class="results-meta" id="results-count">Showing planters</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="clear-filters-btn">Clear</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="catalog-grid"></div>
+
+        <div class="empty-state" id="catalog-empty" style="display:none;">
+          <h3>No Planters Match Those Filters</h3>
+          <p>Clear your filters to view our full collection of ceramic, terracotta, and stone vessels.</p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pot Sizing Guide -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Repotting Reference</span>
+          <h2 class="section-title">How to Pair Your Plant &amp; Planter</h2>
+          <p class="section-subtitle">Choose a decorative planter 1 to 2 inches wider than your plant's nursery grow pot for effortless airflow and watering.</p>
+        </div>
+        <div class="tips-grid">
+          <div class="surface-card">
+            <span class="tip-meta">Small Desk Plants</span>
+            <h3 style="font-size:1.45rem;margin-bottom:0.5rem;">4"–5" Grow Pots → 5"–7" Planter</h3>
+            <p style="color:var(--ink-secondary);font-size:0.92rem;">Ideal for Echeveria, Jade Crassula, Golden Pothos, and compact Snake Plants on desks and bookshelves.</p>
+          </div>
+          <div class="surface-card">
+            <span class="tip-meta">Tabletop &amp; Console</span>
+            <h3 style="font-size:1.45rem;margin-bottom:0.5rem;">6"–7" Grow Pots → 7"–8" Planter</h3>
+            <p style="color:var(--ink-secondary);font-size:0.92rem;">Sized for Peace Lily, Monstera Deliciosa, ZZ Plant, and fragrant Mogra Jasmine on entryway benches.</p>
+          </div>
+          <div class="surface-card">
+            <span class="tip-meta">Floor Statement Trees</span>
+            <h3 style="font-size:1.45rem;margin-bottom:0.5rem;">8"–10" Grow Pots → 10"–12" Planter</h3>
+            <p style="color:var(--ink-secondary);font-size:0.92rem;">Built for Fiddle Leaf Fig, Areca Palm, Bird of Paradise, and Dwarf Olive Trees in living corners and patios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
