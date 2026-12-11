@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — Green Haven Botanical Nursery</title>
+  <meta name="description" content="View botanical specifications, pot finish options, sunlight care requirements, and customer reviews at Green Haven.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="product-details" data-nav="shop">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <div style="border-bottom:1px solid var(--border);background-color:var(--bg-soft);padding:1rem 0;">
+      <div class="container">
+        <nav class="breadcrumbs" style="margin-bottom:0;" aria-label="Breadcrumb">
+          <a href="./index.html">Home</a>
+          <span>/</span>
+          <a href="./shop.html" id="pdp-breadcrumb-cat">Shop All</a>
+          <span>/</span>
+          <span id="pdp-breadcrumb-name" aria-current="page">Plant Details</span>
+        </nav>
+      </div>
+    </div>
+
+    <section class="section-sm">
+      <div class="container" id="pdp-container"></div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Pair &amp; Complement</span>
+            <h2 class="section-title">You May Also Love</h2>
+          </div>
+          <a href="./shop.html" class="link-arrow">
+            View All Plants
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="products-grid" id="pdp-related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/ui.js"></script>
+</body>
+</html>

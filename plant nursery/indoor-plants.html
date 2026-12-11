@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indoor Plants — Green Haven Botanical Nursery</title>
+  <meta name="description" content="Shop indoor houseplants acclimatized for Indian apartments: Monstera, Fiddle Leaf Fig, Snake Plant, Peace Lily, ZZ Plant, and Pothos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="indoor" data-nav="indoor">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero page-hero--split">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./index.html">Home</a>
+            <span>/</span>
+            <span aria-current="page">Indoor Plants</span>
+          </nav>
+          <span class="eyebrow">Sanctuary Foliage</span>
+          <h1 class="page-title">Indoor Plants</h1>
+          <p class="page-lead">From low-light bedroom purifiers to sunlit architectural Monsteras, every indoor plant is shade-acclimatized to thrive inside living spaces.</p>
+        </div>
+        <div class="page-hero-img">
+          <img src="./assets/images/banner-indoor.jpg" alt="Sunlit minimalist home interior styled with potted indoor plants">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-controls">
+          <div class="controls-top">
+            <div class="filter-search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="catalog-search" class="filter-search-input" placeholder="Search indoor plants..." aria-label="Search indoor plants">
+            </div>
+
+            <div class="controls-selects">
+              <select id="filter-care" class="select-control" aria-label="Filter by care difficulty">
+                <option value="all">All Care Levels</option>
+                <option value="beginner">Beginner Friendly</option>
+                <option value="easy">Easy Care</option>
+                <option value="moderate">Moderate</option>
+              </select>
+              <select id="sort-select" class="select-control" aria-label="Sort indoor plants">
+                <option value="featured">Sort: Featured</option>
+                <option value="best-selling">Best Selling</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-chips-row">
+            <div class="filter-chips" role="group" aria-label="Indoor filters">
+              <button type="button" class="filter-chip is-active" data-filter="all">All Indoor</button>
+              <button type="button" class="filter-chip" data-filter="air-purifying">Air-Purifying</button>
+              <button type="button" class="filter-chip" data-filter="low-light">Low Light</button>
+              <button type="button" class="filter-chip" data-filter="succulents">Indoor Succulents</button>
+              <button type="button" class="filter-chip" data-filter="pet-friendly">Pet Friendly</button>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:0.85rem;">
+              <span class="results-meta" id="results-count">Showing indoor plants</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="clear-filters-btn">Clear</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="catalog-grid"></div>
+
+        <div class="empty-state" id="catalog-empty" style="display:none;">
+          <h3>No Indoor Plants Match Those Filters</h3>
+          <p>Reset your selection to explore all our indoor botanicals.</p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn">Show All Indoor Plants</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/ui.js"></script>
+</body>
+</html>

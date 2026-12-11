@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Plants — Green Haven Botanical Nursery</title>
+  <meta name="description" content="Explore Green Haven's complete collection of indoor plants, outdoor flora, flowering shrubs, succulents, air-purifying plants, and handcrafted planters.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="shop" data-nav="shop">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="./index.html">Home</a>
+          <span>/</span>
+          <span aria-current="page">Shop All Plants</span>
+        </nav>
+        <h1 class="page-title">Shop the Nursery</h1>
+        <p class="page-lead">Every specimen is nurtured in breathable organic potting media and priced in Indian Rupees with optional artisan planter upgrades.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-controls">
+          <div class="controls-top">
+            <div class="filter-search-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="catalog-search" class="filter-search-input" placeholder="Search plant name, botanical species, or pot..." aria-label="Search plants">
+            </div>
+
+            <div class="controls-selects">
+              <select id="filter-light" class="select-control" aria-label="Filter by sunlight">
+                <option value="all">All Light Levels</option>
+                <option value="low">Low Light Tolerant</option>
+                <option value="bright-indirect">Bright Indirect</option>
+                <option value="full-sun">Full Direct Sun</option>
+              </select>
+
+              <select id="filter-care" class="select-control" aria-label="Filter by care difficulty">
+                <option value="all">All Care Levels</option>
+                <option value="beginner">Beginner Friendly</option>
+                <option value="easy">Easy Care</option>
+                <option value="moderate">Moderate</option>
+              </select>
+
+              <label style="display:inline-flex;align-items:center;gap:0.45rem;font-size:0.86rem;font-weight:500;cursor:pointer;padding:0.45rem 0.75rem;">
+                <input type="checkbox" id="filter-pet-friendly">
+                <span>Pet Friendly</span>
+              </label>
+
+              <select id="sort-select" class="select-control" aria-label="Sort products">
+                <option value="featured">Sort: Featured</option>
+                <option value="best-selling">Best Selling</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-chips-row">
+            <div class="filter-chips" role="group" aria-label="Category filters">
+              <button type="button" class="filter-chip is-active" data-filter="all">All Catalog</button>
+              <button type="button" class="filter-chip" data-filter="indoor">Indoor Plants</button>
+              <button type="button" class="filter-chip" data-filter="outdoor">Outdoor Plants</button>
+              <button type="button" class="filter-chip" data-filter="flowering">Flowering Plants</button>
+              <button type="button" class="filter-chip" data-filter="succulents">Succulents</button>
+              <button type="button" class="filter-chip" data-filter="air-purifying">Air-Purifying</button>
+              <button type="button" class="filter-chip" data-filter="pots">Pots &amp; Planters</button>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:0.85rem;">
+              <span class="results-meta" id="results-count">Showing all items</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="clear-filters-btn">Clear Filters</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="catalog-grid"></div>
+
+        <div class="empty-state" id="catalog-empty" style="display:none;">
+          <div class="empty-state-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </div>
+          <h3>No Matching Plants Found</h3>
+          <p>Try clearing one of your filters or searching with broader keywords like "indoor", "sun", or "ceramic".</p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/layout.js"></script>
+  <script src="./js/ui.js"></script>
+</body>
+</html>
